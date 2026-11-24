@@ -14,7 +14,7 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="relative bg-white text-[#151816] antialiased">
+    <div className="relative bg-[#FAF9F6] text-[#16181D] antialiased">
       <Navbar />
       <main>
         <Hero />

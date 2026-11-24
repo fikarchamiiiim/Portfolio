@@ -26,13 +26,12 @@ export interface TestimonialItem {
 export const PORTFOLIO_DATA = {
   name: "Zulfikar Chamim",
   firstName: "Zulfikar",
-  roleTopLeft: "FULL",
-  roleTopRight: "STACK",
+  roleTop: "FULL-STACK",
   roleBottom: "AI ENGINEER",
   heroImage: asset("photo-cutout.png"),
   bio: "As a Full-Stack & AI Engineer, I thrive on connecting ideas with innovation, transforming complex concepts into robust, intelligent, and user-friendly solutions.",
   shortBio:
-    "I am a Full-Stack & AI Engineer with a strong focus on intelligent systems, computer vision, and scalable web architecture.",
+    "Full-Stack & AI Engineer focused on intelligent systems, computer vision, and scalable web architecture.",
   about:
     "I've been designing and developing websites and intelligent systems for over 6 years. I love working at the intersection of technology and creativity, always striving to deliver exceptional user experiences.",
   philosophy:
@@ -198,11 +197,11 @@ export const PORTFOLIO_DATA = {
     },
     captions: {
       topLeft:
-        "ENGINEERED FOR DEEP FOCUS—CLEAN CODE EDITORS, FAST TERMINAL WORKFLOWS, AND RAPID PROTOTYPING.",
+        "Engineered for deep focus — clean editors, fast terminal workflows, and rapid prototyping.",
       topRight:
-        "FROM TRAINING PYTORCH MODELS TO DEPLOYING KUBERNETES CLUSTERS ON GCP, EVERY TOOL EARNS ITS PLACE.",
+        "From training PyTorch models to deploying Kubernetes clusters on GCP, every tool earns its place.",
       bottomCenter:
-        "COMBINING HARDWARE TELEMETRY, AI PIPELINES, AND MODERN FULL-STACK FRAMEWORKS INTO RELIABLE PRODUCTION SYSTEMS.",
+        "Combining hardware telemetry, AI pipelines, and modern full-stack frameworks into reliable production systems.",
     },
   },
   aboutImages: {
@@ -213,27 +212,27 @@ export const PORTFOLIO_DATA = {
   testimonials: [
     {
       id: "t1",
-      name: "ARIEF HENDRAWAN",
-      role: "SYSTEMS LEAD · AEROSPACE R&D",
+      name: "Arief Hendrawan",
+      role: "Systems Lead · Aerospace R&D",
       initials: "AH",
       quote:
-        "ZULFIKAR DELIVERED OUR REAL-TIME SCORING AND TELEMETRY PLATFORM WITH REMARKABLE PRECISION. HIS ABILITY TO BRIDGE LOW-LEVEL HARDWARE PROTOCOLS WITH A CLEAN WEB DASHBOARD EXCEEDED EVERY OPERATIONAL REQUIREMENT.",
+        "Zulfikar delivered our real-time scoring and telemetry platform with remarkable precision. His ability to bridge low-level hardware protocols with a clean web dashboard exceeded every operational requirement.",
     },
     {
       id: "t2",
-      name: "DANIEL TAN",
-      role: "ENGINEERING DIRECTOR · SMART URBAN IOT",
+      name: "Daniel Tan",
+      role: "Engineering Director · Smart Urban IoT",
       initials: "DT",
       quote:
-        "WORKING WITH ZULFIKAR ON THE SINGAPORE STREET LIGHTING DASHBOARD WAS SEAMLESS. HE ARCHITECTED A FAST, RESILIENT FASTAPI BACKEND AND TRANSLATED COMPLEX SENSOR STREAMS INTO ACTIONABLE MAINTENANCE INSIGHTS.",
+        "Working with Zulfikar on the Singapore street lighting dashboard was seamless. He architected a fast, resilient FastAPI backend and translated complex sensor streams into actionable maintenance insights.",
     },
     {
       id: "t3",
-      name: "NADIA PRATIWI",
-      role: "PRODUCT MANAGER · COMPUTER VISION LAB",
+      name: "Nadia Pratiwi",
+      role: "Product Manager · Computer Vision Lab",
       initials: "NP",
       quote:
-        "RARE COMBINATION OF DEEP LEARNING RIGOR AND FULL-STACK CRAFT. FROM REAL-TIME VIDEO ACTION NARRATION TO BIOMETRIC LANDMARK TOOLS, ZULFIKAR CONSISTENTLY SHIPS POLISHED, PRODUCTION-READY AI PRODUCTS.",
+        "Rare combination of deep learning rigor and full-stack craft. From real-time video action narration to biometric landmark tools, Zulfikar consistently ships polished, production-ready AI products.",
     },
   ] as TestimonialItem[],
 };

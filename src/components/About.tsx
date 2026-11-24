@@ -7,133 +7,106 @@ export default function About() {
   const [showFullStack, setShowFullStack] = useState(false);
 
   return (
-    <section id="about" className="w-full py-20 sm:py-28 px-5 sm:px-8 md:px-12">
+    <section
+      id="about"
+      className="w-full py-20 sm:py-28 px-5 sm:px-8 md:px-12 border-t border-[#DCD8CE]"
+    >
       <div className="max-w-[1280px] mx-auto">
-        {/* Giant Staggered Editorial Headline with Inline 3D Isometric Visual */}
+        {/* Clean Editorial Two-Line Statement */}
         <div className="mb-14 sm:mb-20">
-          <div className="flex flex-col lg:flex-row lg:items-center gap-5 lg:gap-7">
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.55 }}
-              className="font-display-editorial text-[#0E6642] text-6xl sm:text-8xl lg:text-[106px] xl:text-[120px] shrink-0"
-            >
-              PASSIONATE
-            </motion.h2>
-
-            {/* Inline 3D Isometric Tech Cube */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.94 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.55, delay: 0.1 }}
-              className="w-40 sm:w-48 h-24 sm:h-28 bg-[#F4F3EE] overflow-hidden shrink-0"
-            >
-              <img
-                src={PORTFOLIO_DATA.aboutImages.inlineCube}
-                alt="Isometric AI microchip architecture"
-                loading="lazy"
-                className="w-full h-full object-cover"
-              />
-            </motion.div>
-
-            {/* Right Microcopy */}
-            <p className="font-micro text-[10px] sm:text-[11px] leading-[1.7] text-[#151816] max-w-[270px]">
-              INNOVATION AND ENGINEERING. PASSIONATE ABOUT ARCHITECTURE,
-              COMPUTER VISION, AND CREATING INTELLIGENT INTERACTIVE EXPERIENCES.
-            </p>
-          </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
+          <span className="font-micro text-[10px] text-[#C4552D] block mb-3">
+            02 — ABOUT &amp; CRAFT
+          </span>
+          <motion.h2
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.55, delay: 0.1 }}
-            className="mt-2 sm:mt-3 lg:text-right"
+            transition={{ duration: 0.55 }}
+            className="font-display-editorial text-[#16325B] text-6xl sm:text-8xl lg:text-[110px]"
           >
-            <span className="font-display-editorial text-[#0E6642] text-6xl sm:text-8xl lg:text-[106px] xl:text-[120px]">
-              ABOUT DEVELOPMENT
-            </span>
-          </motion.div>
+            CRAFTING INTELLIGENT
+            <br />
+            SYSTEMS &amp; INTERFACES
+          </motion.h2>
         </div>
 
-        {/* Lower Asymmetric 3-Column Editorial Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-8 items-center">
-          {/* Left: Isometric AI Layers Visual */}
+        {/* Clean 12-Column Editorial Split */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          {/* Left: Single Crisp Framed Visual */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.55 }}
-            className="md:col-span-3"
+            className="lg:col-span-5"
           >
-            <div className="aspect-square w-full bg-[#F4F3EE] overflow-hidden">
+            <div className="aspect-[4/3.4] w-full bg-[#F0EDE6] rounded-[4px] overflow-hidden border border-[#E2DED5]">
               <img
                 src={PORTFOLIO_DATA.aboutImages.leftLayers}
                 alt="Modular full-stack and AI system layers"
                 loading="lazy"
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-700"
               />
             </div>
-          </motion.div>
-
-          {/* Middle: Work Experience & Summary */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55, delay: 0.1 }}
-            className="md:col-span-4 md:px-2"
-          >
-            <h3 className="font-display-editorial text-2xl sm:text-[26px] text-[#151816] mb-3">
-              WORK EXPERIENCE
-            </h3>
-            <p className="font-micro text-[10px] sm:text-[11px] leading-[1.75] text-[#4C524E] mb-5">
-              {PORTFOLIO_DATA.about.toUpperCase()}
+            <p className="font-micro text-[10px] text-[#555B66] mt-3">
+              ARCHITECTURE · COMPUTER VISION · PRODUCTION SYSTEMS
             </p>
-            <div className="flex flex-wrap gap-1.5">
-              {PORTFOLIO_DATA.skills.slice(0, 8).map((skill) => (
-                <span
-                  key={skill}
-                  className="font-micro text-[9px] px-2.5 py-1 bg-[#ECEAE1] text-[#151816] rounded-[2px]"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
           </motion.div>
 
-          {/* Right: Tech Visual + Philosophy + View Full Stack Pill */}
+          {/* Right: Editorial Bio, Philosophy & Tech Stack */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.55, delay: 0.15 }}
-            className="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center"
+            transition={{ duration: 0.55, delay: 0.08 }}
+            className="lg:col-span-7 flex flex-col justify-between"
           >
-            <div className="aspect-square w-full bg-[#F4F3EE] overflow-hidden">
-              <img
-                src={PORTFOLIO_DATA.aboutImages.rightCube}
-                alt="Precision engineering core"
-                loading="lazy"
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-              />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pb-8 border-b border-[#DCD8CE]">
+              <div>
+                <h3 className="font-display-editorial text-2xl sm:text-[28px] text-[#16181D] mb-3">
+                  EXPERIENCE
+                </h3>
+                <p className="text-sm leading-[1.75] text-[#454A54]">
+                  {PORTFOLIO_DATA.about}
+                </p>
+              </div>
+              <div>
+                <h3 className="font-display-editorial text-2xl sm:text-[28px] text-[#16181D] mb-3">
+                  APPROACH
+                </h3>
+                <p className="text-sm leading-[1.75] text-[#454A54]">
+                  {PORTFOLIO_DATA.philosophy}
+                </p>
+              </div>
             </div>
 
-            <div className="flex flex-col items-start">
-              <p className="font-micro text-[10px] sm:text-[11px] leading-[1.75] text-[#4C524E] mb-6">
-                {PORTFOLIO_DATA.philosophy.toUpperCase()}
-              </p>
-              <button
-                type="button"
-                id="about-view-stack-btn"
-                onClick={() => setShowFullStack((prev) => !prev)}
-                className="pill-outline cursor-pointer"
-              >
-                <span>{showFullStack ? "HIDE STACK" : "VIEW ALL STACK"}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </button>
+            {/* Core Stack Chips + Expandable Full Matrix */}
+            <div className="pt-8">
+              <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
+                <span className="font-micro text-[10px] text-[#555B66]">
+                  CORE TECHNOLOGIES
+                </span>
+                <button
+                  type="button"
+                  id="about-view-stack-btn"
+                  onClick={() => setShowFullStack((prev) => !prev)}
+                  className="pill-outline cursor-pointer"
+                >
+                  <span>{showFullStack ? "HIDE MATRIX" : "FULL STACK MATRIX"}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {PORTFOLIO_DATA.skills.slice(0, 10).map((skill) => (
+                  <span
+                    key={skill}
+                    className="font-micro text-[10px] px-3 py-1.5 bg-[#F0EDE6] text-[#16181D] rounded-[2px]"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
             </div>
           </motion.div>
         </div>
@@ -148,19 +121,19 @@ export default function About() {
               transition={{ duration: 0.35 }}
               className="overflow-hidden"
             >
-              <div className="mt-12 pt-10 border-t border-[#E2DFD5] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              <div className="mt-12 pt-10 border-t border-[#DCD8CE] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 {PORTFOLIO_DATA.skillGroups.map((group) => (
                   <div key={group.label}>
-                    <h4 className="font-display-editorial text-xl text-[#0E6642] mb-3">
+                    <h4 className="font-display-editorial text-2xl text-[#16325B] mb-3">
                       {group.label}
                     </h4>
                     <ul className="space-y-1.5">
                       {group.items.map((item) => (
                         <li
                           key={item}
-                          className="font-micro text-[11px] text-[#151816] flex items-center gap-2"
+                          className="font-micro text-[11px] text-[#16181D] flex items-center gap-2"
                         >
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#0E6642]" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#C4552D]" />
                           <span>{item}</span>
                         </li>
                       ))}

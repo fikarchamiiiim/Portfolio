@@ -1,29 +1,31 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Anton", Impact, sans-serif;
+  --font-display: "Big Shoulders Display", Impact, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-script: "Yellowtail", cursive;
 
-  --color-emerald-editorial: #0E6642;
-  --color-emerald-deep: #094D31;
-  --color-stone-canvas: #ECEAE1;
-  --color-stone-border: #D9D6CA;
-  --color-ink: #151816;
-  --color-ink-muted: #4C524E;
+  --color-navy-editorial: #16325B;
+  --color-navy-deep: #0F2342;
+  --color-terracotta: #C4552D;
+  --color-paper: #FAF9F6;
+  --color-stone-frame: #F0EDE6;
+  --color-stone-border: #DCD8CE;
+  --color-ink: #16181D;
+  --color-ink-muted: #555B66;
 }
 
 @layer base {
   html {
-    background-color: #ffffff;
+    background-color: var(--color-paper);
     color: var(--color-ink);
     font-family: var(--font-sans);
     scroll-behavior: smooth;
   }
 
   body {
-    background-color: #ffffff;
+    background-color: var(--color-paper);
     color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -31,7 +33,7 @@
   }
 
   ::selection {
-    background-color: #0E6642;
+    background-color: #16325B;
     color: #ffffff;
   }
 }
@@ -39,8 +41,13 @@
 .font-display-editorial {
   font-family: var(--font-display);
   text-transform: uppercase;
-  letter-spacing: 0.01em;
-  line-height: 0.9;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 0.88;
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif);
 }
 
 .font-micro {
@@ -49,16 +56,12 @@
   letter-spacing: 0.08em;
 }
 
-.font-signature {
-  font-family: var(--font-script);
-}
-
 .pill-outline {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid #151816;
+  border: 1px solid #16181D;
   border-radius: 9999px;
   padding: 0.65rem 1.5rem;
   font-family: var(--font-mono);
@@ -66,14 +69,14 @@
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #151816;
+  color: #16181D;
   background-color: transparent;
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
 }
 
 .pill-outline:hover {
-  background-color: #0E6642;
-  border-color: #0E6642;
+  background-color: #16325B;
+  border-color: #16325B;
   color: #ffffff;
   transform: translateY(-1px);
 }
